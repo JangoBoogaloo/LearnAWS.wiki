@@ -10,6 +10,9 @@ Cloud computing is the on-demand delivery of IT resources over the internet with
 6. Go global in minutes
 
 ## Cloud computing models
-### Infrastructure as a Service (IaaS): network, computer, data storage
-### Platform as a Service (PaaS): deploy manage applications
-### Software as a Service (SaaS): software product (from service provider), end user product
+### Infrastructure as a Service (IaaS)
+network, computer, data storage
+### Platform as a Service (PaaS)
+deploy manage applications
+### Software as a Service (SaaS)
+software product (from service provider), end user product
