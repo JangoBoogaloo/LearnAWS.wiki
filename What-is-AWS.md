@@ -8,3 +8,8 @@ Cloud computing is the on-demand delivery of IT resources over the internet with
 4. Increase speed and agility
 5. Stop spending money running/maintaining data centers
 6. Go global in minutes
+
+## Cloud computing models
+### Infrastructure as a Service (IaaS)
+### Platform as a Service (PaaS)
+### Software as a Service (SaaS)
