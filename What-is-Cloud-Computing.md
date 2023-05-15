@@ -16,3 +16,5 @@ network, computer, data storage
 deploy manage applications
 ### Software as a Service (SaaS)
 software product (from service provider), end user product
+### Compute as a Service (CaaS)
+virtual machines, container services, and serverless
