@@ -3,3 +3,5 @@ cannot see or access the infrastructure that hosting your solution
 
 ## AWS Fargate - Serverless Containers
 ![Screenshot 2023-05-17 at 10 24 02 AM](https://github.com/JangoBoogaloo/LearnAWS/assets/1152134/e3e3238a-739a-49be-9bbb-726f3b7723c6)
+
+## AWS Lambda
