@@ -5,10 +5,16 @@
 
 frequently update data
 
+Since block storage is optimized for low-latency operations, it is a typical storage choice for high-performance enterprise workloads, such as databases or enterprise resource planning (ERP) systems, that require low-latency storage.
+
+
+
 ### Object Storage
 - 1 big chunk of data
 
 write once read many times.
+
+Object storage is generally useful when storing large data sets, unstructured files like media assets, and static assets, such as photos.
 
 
 ### File Storage
@@ -19,4 +25,3 @@ Large content repositories
 Development environments
 
 User home directories
-
