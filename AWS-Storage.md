@@ -1,6 +1,6 @@
 ## Storage Type
 
-### [Block Storage](https://github.com/JangoBoogaloo/LearnAWS/wiki/Block-Storage)
+### Block Storage
 - file split to blocks of data
 
 frequently update data
@@ -9,7 +9,7 @@ Since block storage is optimized for low-latency operations, it is a typical sto
 
 
 
-### Object Storage
+### [Object Storage](https://github.com/JangoBoogaloo/LearnAWS/wiki/Object-Storage)
 - 1 big chunk of data
 
 write once read many times.
