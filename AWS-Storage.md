@@ -27,7 +27,9 @@ Development environments
 User home directories
 
 
-## Amazon EC2 Instance Storage
+## Amazon EC2 Instance Storage (temporary data)
+- data attached to instance, really fast
+- once instance is gone, data is gone
 
-## Amazon Elastic Block Storage
-
+## Amazon Elastic Block Storage (persistence data)
+- Only EC2 instances talk with EBS
