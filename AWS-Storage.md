@@ -9,3 +9,6 @@ frequently update data
 - 1 big chunk of data
 
 write once read many times.
+
+
+### File Storage
