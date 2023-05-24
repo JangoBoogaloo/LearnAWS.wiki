@@ -1,6 +1,6 @@
 ## Storage Type
 
-### Block Storage
+### [Block Storage](https://github.com/JangoBoogaloo/LearnAWS/wiki/Block-Storage)
 - file split to blocks of data
 
 frequently update data
