@@ -25,3 +25,9 @@ Large content repositories
 Development environments
 
 User home directories
+
+
+## Amazon EC2 Instance Storage
+
+## Amazon Elastic Block Storage
+
