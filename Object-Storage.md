@@ -10,4 +10,5 @@
 Policy
 - use JSON format
 - what action allowed or denied on the bucket
+- can only placed on buckets
 
