@@ -31,5 +31,5 @@ User home directories
 - data attached to instance, really fast
 - once instance is gone, data is gone
 
-## Amazon Elastic Block Storage (persistence data)
+## EBS - Amazon Elastic Block Storage (persistence data) 
 - Only EC2 instances talk with EBS
