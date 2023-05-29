@@ -17,7 +17,7 @@ write once read many times.
 Object storage is generally useful when storing large data sets, unstructured files like media assets, and static assets, such as photos.
 
 
-### EFS - Amazon Elastic File Storage
+### EFS - Amazon Elastic File System (File Storage)
 File storage is ideal when you require centralized access to files that need to be easily shared and managed by multiple host computers. Typically, this storage is mounted onto multiple hosts and requires file locking and integration with existing file system communication protocols.Common use cases for file storage include:
 
 Large content repositories
